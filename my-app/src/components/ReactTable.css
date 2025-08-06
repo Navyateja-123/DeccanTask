@@ -1,0 +1,14 @@
+table{
+    width: 50%;
+}
+th,td{
+    padding: 12px 15px;
+}
+th{
+    background-color:pink;
+    color: white;
+    font-weight: bold;
+}
+tr{
+    background-color: lightskyblue;
+}
